@@ -1,3 +1,5 @@
+# Ido Tzror
+
 # React Skills Test - Posts & Comments Application
 
 A responsive React application built for assessing frontend development skills. The application fetches data from the public **JSONPlaceholder API**, presents it in a card-based layout, and implements client-side search filtering, detailed post & comment views, post creation, and local persistence.
